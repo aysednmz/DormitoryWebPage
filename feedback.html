@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>KYK Guide</title>
+
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap-grid.min.css">
+        <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="row bg-info text-white baslik">
+                <div class="col-sm-12">
+                    <h1>Sakarya Girl Dormitory</h1>
+                </div>
+            </div>
+
+            <div class="bosluk"></div>
+
+            <div class="row">
+                <div class="col-sm-12" style="text-align: center;">
+                    <div class="btn-group">
+                        <a href="index.html" class="btn btn-secondary">Home Page</a>
+                        <a href="rooms.html" class="btn btn-secondary">Rooms</a>
+                        <a href="registiration.html" class="btn btn-secondary">Appy For The Dormitory</a>
+                        <a href="communication.html" class="btn btn-secondary">Communication</a>
+                        <a href="feedback.html" class="btn btn-secondary active">Give Us A Feedback</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bosluk"></div>
+
+            <div class="row">
+                <div>
+                    <h2 class="text-info">Give Us A Feedback</h2>
+                    <div class="bosluk"></div>
+                    <p><strong>Please rate your experince (1: Very Bad - 5: Excellent)</strong></p>
+                    <form action="feedbackSuccessful.html">
+                        <label class="fw-bold" for="wifi">Wifi Quality: </label>
+                        <br>
+                        <select name="wifi" id="wifi" required>
+                            <option value="" selected disabled>Choose a rating</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                        <br><br>
+                        <label class="fw-bold" for="wifi">Room Cleaning: </label>
+                        <br>
+                        <select name="wifi" id="wifi" required>
+                            <option value="" selected disabled>Choose a rating</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                        <br><br>
+                        <label class="fw-bold" for="wifi">Transport: </label>
+                        <br>
+                        <select name="wifi" id="wifi" required>
+                            <option value="" selected disabled>Choose a rating</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                        <br><br>
+                        <label class="fw-bold" for="wifi">Comfort: </label>
+                        <br>
+                        <select name="wifi" id="wifi" required>
+                            <option value="" selected disabled>Choose a rating</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                        <br><br>
+                        <label for="comments" class="fw-bold">Your Comment:</label>
+                        <textarea class="form-control" id="comments" name="comments" rows="3" placeholder="Give us a feedback in order to help us to improve something."></textarea>
+                        <br><br>
+                        <input type="submit" class="btn btn-secondary" value="Submit Your Ratings">
+                    </form>
+                </div>
+            </div>
+        </div>
+    </body>

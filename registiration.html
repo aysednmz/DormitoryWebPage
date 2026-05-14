@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>KYK Guide</title>
+
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap-grid.min.css">
+        <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="row bg-info text-white baslik">
+                <div class="col-sm-12">
+                    <h1>Sakarya Girl Dormitory</h1>
+                </div>
+            </div>
+
+            <div class="bosluk"></div>
+
+            <div class="row">
+                <div class="col-sm-12" style="text-align: center;">
+                    <div class="btn-group">
+                        <a href="index.html" class="btn btn-secondary">Home Page</a>
+                        <a href="rooms.html" class="btn btn-secondary">Rooms</a>
+                        <a href="registiration.html" class="btn btn-secondary active">Appy For The Dormitory</a>
+                        <a href="communication.html" class="btn btn-secondary">Communication</a>
+                        <a href="feedback.html" class="btn btn-secondary">Give Us A Feedback</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bosluk"></div>
+
+            <div class="row">
+                    <div class=" col-sm-6 form">
+                        <h2 class="text-info" style="text-align: center;">Application Form</h2>
+
+                        <div class="bosluk"></div>
+
+                        <form action="successful.html">
+                            <label for="nm"><strong>Name:</strong></label>
+                            <br>
+                            <input type="text" name="nm" required >
+                            <br><br>
+                            <label for="snm"><strong>Surname:</strong></label>
+                            <br>
+                            <input type="text" name="snm" required >     
+                            <br><br>
+                            <label for="email"><strong>E-mail:</strong></label>   
+                            <br>
+                            <input type="email" name="email" required >   
+                            <br><br>
+                            <label for="phone"><strong>Telephone Number:</strong></label>
+                            <br>
+                            <label for="message"><small>(Lütfen telefon numaranızı başında "0" olmadan giriniz.)
+                            </small></label>
+                            <br>
+                            <input type="text" name="phone" required pattern="[0-9]{10}" >
+                            <br><br>
+                            <label><strong>Room Choice</strong></label>
+                            <br>
+                            <input type="radio" name="room" value="1" checked>Single Room
+                            <br>
+                            <input type="radio" name="room" value="2">Double Room
+                            <br>
+                            <input type="radio" name="room" value="3">Triple Room
+                            <br><br>
+
+                            <div style="text-align: center;">
+                                <input type="submit" class="btn btn-secondary btn-lg" value="Submit Your Application Form">
+                            </div>
+                        </form>
+                    </div>
+                <div class="col-sm-6 form">
+                    <h2 class="text-info" style="text-align: center;">Reach Rooms Options</h2>
+
+                    <div class="bosluk"></div>
+                    
+                    <div class="row" style="text-align: center;">
+                        <div class="col-sm-6">
+                        <label for="singleRoom"><strong>Single Room</strong></label>
+                        <br>
+                        <a href="singleRoom.html">
+                            <img src="singleRoom.jpg" class="img-thumbnail img-fluid" alt="Single Room">
+                        </a>
+                        </div>
+                        <div class="col-sm-6">
+                            <label   label for="doubleRoom"><strong>Double Room</strong></label>
+                            <br>
+                            <a href="doubleRoom.html">
+                                <img src="doubleRoom.jpg" class="img-thumbnail img-fluid" alt="Single Room">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="row" style="text-align: center;">
+                        <div class="col-sm-3"></div>
+                        <div class="col-sm-6">
+                            <label for="tripleRoom"><strong>Triple Room</strong></label>
+                            <br>
+                            <a href="tripleRoom.html">
+                                <img src="tripleRoom.jpg" class="img-thumbnail img-fluid" alt="Single Room">
+                            </a>
+                        </div>
+                    </div>                                                                         
+                </div>
+
+                <div class="bosluk"></div>
+
+            </div>
+        </div>
+    </body>
+</html>
